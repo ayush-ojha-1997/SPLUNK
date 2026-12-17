@@ -1,0 +1,17 @@
+
+# Python virtual environment
+.venv/
+ 
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+ 
+# Application logs
+*.log
+ 
+# Local environment variables
+.env
+ 
+# Downloaded build artifacts
+artifacts/
