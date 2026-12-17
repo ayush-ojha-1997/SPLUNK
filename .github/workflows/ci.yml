@@ -1,0 +1,11 @@
+ 
+      - name: Package Flask Application
+        run: |
+          zip flask-application.zip app.py requirements.txt
+ 
+      - name: Upload Application Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: flask-application
+          path: flask-application.zip
+          retention-days: 7
